@@ -7342,7 +7342,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Flamemon,
         .shinyPalette = gMonShinyPalette_Flamemon,
         .iconSprite = gMonIcon_Flamemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 5,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_FlamemonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 64),
