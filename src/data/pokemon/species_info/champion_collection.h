@@ -14885,7 +14885,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Honeybeemon,
         .shinyPalette = gMonShinyPalette_Honeybeemon,
         .iconSprite = gMonIcon_Honeybeemon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 11, SHADOW_SIZE_M)
         FOOTPRINT(Honeybeemon)
