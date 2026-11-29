@@ -7580,7 +7580,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gabumon_x,
         .shinyPalette = gMonShinyPalette_Gabumon_x,
         .iconSprite = gMonIcon_Gabumon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 3,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(4, 14, SHADOW_SIZE_L)
         FOOTPRINT(Gabumon_x)
