@@ -10197,7 +10197,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Gargomon,
         .shinyPalette = gMonShinyPalette_Gargomon,
         .iconSprite = gMonIcon_Gargomon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 10, SHADOW_SIZE_L)
         FOOTPRINT(Gargomon)
