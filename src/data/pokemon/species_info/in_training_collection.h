@@ -2089,7 +2089,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .palette = gMonPalette_Hopmon,
         .shinyPalette = gMonShinyPalette_Hopmon,
         .iconSprite = gMonIcon_Hopmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 0, SHADOW_SIZE_L)
         FOOTPRINT(Hopmon)
