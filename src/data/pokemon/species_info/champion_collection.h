@@ -9451,7 +9451,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Flarerizamon,
         .shinyPalette = gMonShinyPalette_Flarerizamon,
         .iconSprite = gMonIcon_Flarerizamon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 2,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_FlarerizamonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 56),
