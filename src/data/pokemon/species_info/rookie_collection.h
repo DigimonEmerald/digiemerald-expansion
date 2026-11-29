@@ -9113,7 +9113,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Herissmon,
         .shinyPalette = gMonShinyPalette_Herissmon,
         .iconSprite = gMonIcon_Herissmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 1,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_HerissmonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(40, 56),
