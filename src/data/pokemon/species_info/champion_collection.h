@@ -10351,7 +10351,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Garurumon,
         .shinyPalette = gMonShinyPalette_Garurumon,
         .iconSprite = gMonIcon_Garurumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(4, 8, SHADOW_SIZE_L)
         FOOTPRINT(Garurumon)
