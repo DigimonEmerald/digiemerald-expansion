@@ -16379,7 +16379,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Tinkermon,
         .shinyPalette = gMonShinyPalette_Tinkermon,
         .iconSprite = gMonIcon_Tinkermon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, 2, SHADOW_SIZE_M)
         FOOTPRINT(Tinkermon)
