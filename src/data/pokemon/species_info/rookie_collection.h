@@ -15013,7 +15013,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Soundbirdmon,
         .shinyPalette = gMonShinyPalette_Soundbirdmon,
         .iconSprite = gMonIcon_Soundbirdmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 3, SHADOW_SIZE_S)
         FOOTPRINT(Soundbirdmon)
