@@ -17792,7 +17792,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Hackmon,
         .shinyPalette = gMonShinyPalette_Hackmon,
         .iconSprite = gMonIcon_Hackmon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(0, -3, SHADOW_SIZE_S)
         FOOTPRINT(Hackmon)
