@@ -10897,7 +10897,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Gekomon,
         .shinyPalette = gMonShinyPalette_Gekomon,
         .iconSprite = gMonIcon_Gekomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Gekomon)
