@@ -8009,7 +8009,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gazimon_x,
         .shinyPalette = gMonShinyPalette_Gazimon_x,
         .iconSprite = gMonIcon_Gazimon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 9, SHADOW_SIZE_M)
         FOOTPRINT(Gazimon_x)
