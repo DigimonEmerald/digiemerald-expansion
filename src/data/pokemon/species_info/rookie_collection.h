@@ -8319,7 +8319,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Goblimon,
         .shinyPalette = gMonShinyPalette_Goblimon,
         .iconSprite = gMonIcon_Goblimon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_GoblimonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
