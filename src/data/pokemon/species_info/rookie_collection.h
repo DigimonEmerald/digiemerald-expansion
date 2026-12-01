@@ -8233,7 +8233,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gizumon,
         .shinyPalette = gMonShinyPalette_Gizumon,
         .iconSprite = gMonIcon_Gizumon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 5,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_GizumonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 48),
