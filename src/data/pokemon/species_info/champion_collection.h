@@ -11051,7 +11051,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Geogreymon,
         .shinyPalette = gMonShinyPalette_Geogreymon,
         .iconSprite = gMonIcon_Geogreymon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 17, SHADOW_SIZE_L)
         FOOTPRINT(Geogreymon)
