@@ -4785,7 +4785,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .palette = gMonPalette_Kingsukamon,
         .shinyPalette = gMonShinyPalette_Kingsukamon,
         .iconSprite = gMonIcon_Kingsukamon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(4, -5, SHADOW_SIZE_M)
         FOOTPRINT(Kingsukamon)
