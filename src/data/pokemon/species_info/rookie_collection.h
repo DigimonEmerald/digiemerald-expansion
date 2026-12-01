@@ -9949,7 +9949,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kodokugumon,
         .shinyPalette = gMonShinyPalette_Kodokugumon,
         .iconSprite = gMonIcon_Kodokugumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 11, SHADOW_SIZE_S)
         FOOTPRINT(Kodokugumon)
