@@ -17868,7 +17868,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gumdramon,
         .shinyPalette = gMonShinyPalette_Gumdramon,
         .iconSprite = gMonIcon_Gumdramon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(0, -4, SHADOW_SIZE_S)
         FOOTPRINT(Gumdramon)
