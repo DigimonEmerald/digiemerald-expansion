@@ -10019,7 +10019,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kokabuterimon,
         .shinyPalette = gMonShinyPalette_Kokabuterimon,
         .iconSprite = gMonIcon_Kokabuterimon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KokabuterimonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(32, 64),
