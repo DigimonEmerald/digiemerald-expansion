@@ -8569,7 +8569,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gotsumon,
         .shinyPalette = gMonShinyPalette_Gotsumon,
         .iconSprite = gMonIcon_Gotsumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-3, 14, SHADOW_SIZE_M)
         FOOTPRINT(Gotsumon)
