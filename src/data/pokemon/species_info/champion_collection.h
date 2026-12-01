@@ -11211,7 +11211,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Geremon,
         .shinyPalette = gMonShinyPalette_Geremon,
         .iconSprite = gMonIcon_Geremon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 12, SHADOW_SIZE_S)
         FOOTPRINT(Geremon)
