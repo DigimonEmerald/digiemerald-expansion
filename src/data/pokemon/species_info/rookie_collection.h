@@ -8870,7 +8870,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Hagurumon_x,
         .shinyPalette = gMonShinyPalette_Hagurumon_x,
         .iconSprite = gMonIcon_Hagurumon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 6, SHADOW_SIZE_S)
         FOOTPRINT(Hagurumon_x)
