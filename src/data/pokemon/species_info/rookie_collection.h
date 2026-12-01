@@ -8408,7 +8408,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gomamon,
         .shinyPalette = gMonShinyPalette_Gomamon,
         .iconSprite = gMonIcon_Gomamon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, -8, SHADOW_SIZE_M)
         FOOTPRINT(Gomamon)
