@@ -9876,7 +9876,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Keramon_x,
         .shinyPalette = gMonShinyPalette_Keramon_x,
         .iconSprite = gMonIcon_Keramon_x,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 10, SHADOW_SIZE_S)
         FOOTPRINT(Keramon_x)
