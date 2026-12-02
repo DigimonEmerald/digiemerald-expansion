@@ -11866,7 +11866,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Modokibetamon,
         .shinyPalette = gMonShinyPalette_Modokibetamon,
         .iconSprite = gMonIcon_Modokibetamon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-1, 1, SHADOW_SIZE_S)
         FOOTPRINT(Modokibetamon)
