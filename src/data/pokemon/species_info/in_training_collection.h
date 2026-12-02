@@ -2161,7 +2161,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .palette = gMonPalette_Kakkinmon,
         .shinyPalette = gMonShinyPalette_Kakkinmon,
         .iconSprite = gMonIcon_Kakkinmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 5,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KakkinmonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 56),

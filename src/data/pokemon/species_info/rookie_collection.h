@@ -17618,7 +17618,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kamemon,
         .shinyPalette = gMonShinyPalette_Kamemon,
         .iconSprite = gMonIcon_Kamemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KamemonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
