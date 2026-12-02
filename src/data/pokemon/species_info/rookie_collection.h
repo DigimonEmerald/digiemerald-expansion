@@ -10263,7 +10263,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kokuwamon_x,
         .shinyPalette = gMonShinyPalette_Kokuwamon_x,
         .iconSprite = gMonIcon_Kokuwamon_x,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 6, SHADOW_SIZE_S)
         FOOTPRINT(Kokuwamon_x)
