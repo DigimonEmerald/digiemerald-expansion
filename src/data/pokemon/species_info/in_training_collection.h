@@ -2767,7 +2767,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .palette = gMonPalette_Kyokyomon,
         .shinyPalette = gMonShinyPalette_Kyokyomon,
         .iconSprite = gMonIcon_Kyokyomon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-3, 3, SHADOW_SIZE_M)
         FOOTPRINT(Kyokyomon)
