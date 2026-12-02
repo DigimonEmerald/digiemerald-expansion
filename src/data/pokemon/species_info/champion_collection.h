@@ -15542,7 +15542,7 @@ const struct SpeciesInfo gSpeciesInfoGen4[] =
         .palette = gMonPalette_Morishellmon,
         .shinyPalette = gMonShinyPalette_Morishellmon,
         .iconSprite = gMonIcon_Morishellmon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(5, 12, SHADOW_SIZE_M)
         FOOTPRINT(Morishellmon)
