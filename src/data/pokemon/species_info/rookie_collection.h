@@ -5000,7 +5000,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kunemon,
         .shinyPalette = gMonShinyPalette_Kunemon,
         .iconSprite = gMonIcon_Kunemon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 4, SHADOW_SIZE_M)
         FOOTPRINT(Kunemon)
