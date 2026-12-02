@@ -10522,7 +10522,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kudamon,
         .shinyPalette = gMonShinyPalette_Kudamon,
         .iconSprite = gMonIcon_Kudamon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KudamonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(40, 32),
