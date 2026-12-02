@@ -2840,7 +2840,7 @@ const struct SpeciesInfo gSpeciesInfoGen2[] =
         .palette = gMonPalette_Kyupimon,
         .shinyPalette = gMonShinyPalette_Kyupimon,
         .iconSprite = gMonIcon_Kyupimon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 8, SHADOW_SIZE_M)
         FOOTPRINT(Kyupimon)
