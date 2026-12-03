@@ -12049,12 +12049,27 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_CLOCKMON_FUSION
 
-#if P_FAMILY_COREDRAMON_BLUE
+#if !P_GBA_STYLE_SPECIES_GFX
+#if !P_GBA_STYLE_SPECIES_GFX
     const u32 gMonFrontPic_Coredramon_blue[] = INCBIN_U32("graphics/pokemon/coredramon_blue/anim_front.4bpp.smol");
     const u16 gMonPalette_Coredramon_blue[] = INCBIN_U16("graphics/pokemon/coredramon_blue/normal.gbapal");
     const u32 gMonBackPic_Coredramon_blue[] = INCBIN_U32("graphics/pokemon/coredramon_blue/back.4bpp.smol");
     const u16 gMonShinyPalette_Coredramon_blue[] = INCBIN_U16("graphics/pokemon/coredramon_blue/shiny.gbapal");
+#else
+    const u32 gMonFrontPic_Coredramon_blue[] = INCBIN_U32("graphics/pokemon/coredramon_blue/anim_front_gba.4bpp.smol");
+    const u16 gMonPalette_Coredramon_blue[] = INCBIN_U16("graphics/pokemon/coredramon_blue/normal_gba.gbapal");
+    const u32 gMonBackPic_Coredramon_blue[] = INCBIN_U32("graphics/pokemon/coredramon_blue/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_Coredramon_blue[] = INCBIN_U16("graphics/pokemon/coredramon_blue/shiny_gba.gbapal");
+    const u32 gMonFrontPic_Coredramon_blue[] = INCBIN_U32("graphics/pokemon/coredramon_blue/anim_front_gba.4bpp.smol");
+    const u16 gMonPalette_Coredramon_blue[] = INCBIN_U16("graphics/pokemon/coredramon_blue/normal_gba.gbapal");
+    const u32 gMonBackPic_Coredramon_blue[] = INCBIN_U32("graphics/pokemon/coredramon_blue/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_Coredramon_blue[] = INCBIN_U16("graphics/pokemon/coredramon_blue/shiny_gba.gbapal");
+#endif //P_GBA_STYLE_SPECIES_GFX
+#if !P_GBA_STYLE_SPECIES_ICONS
     const u8 gMonIcon_Coredramon_blue[] = INCBIN_U8("graphics/pokemon/coredramon_blue/icon.4bpp");
+#else
+    const u8 gMonIcon_Coredramon_blue[] = INCBIN_U8("graphics/pokemon/coredramon_blue/icon_gba.4bpp");
+#endif //P_GBA_STYLE_SPECIES_ICONS
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Coredramon_blue[] = INCBIN_U8("graphics/pokemon/coredramon_blue/footprint.1bpp");
 #endif //P_FOOTPRINTS
@@ -12745,31 +12760,58 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //P_FAMILY_DOGGYMON
 
 #if P_FAMILY_DOLPHMON
+#if !P_GBA_STYLE_SPECIES_GFX
     const u32 gMonFrontPic_DolphmonNormal[] = INCBIN_U32("graphics/pokemon/dolphmon/anim_front.4bpp.smol");
     const u16 gMonPalette_DolphmonNormal[] = INCBIN_U16("graphics/pokemon/dolphmon/normal.gbapal");
     const u32 gMonBackPic_DolphmonNormal[] = INCBIN_U32("graphics/pokemon/dolphmon/back.4bpp.smol");
     const u16 gMonShinyPalette_DolphmonNormal[] = INCBIN_U16("graphics/pokemon/dolphmon/shiny.gbapal");
-    const u8 gMonIcon_DolphmonNormal[] = INCBIN_U8("graphics/pokemon/dolphmon/icon.4bpp");
-#if P_FOOTPRINTS
-    const u8 gMonFootprint_Dolphmon[] = INCBIN_U8("graphics/pokemon/dolphmon/footprint.1bpp");
-#endif //P_FOOTPRINTS
 
     const u32 gMonFrontPic_DolphmonSunny[] = INCBIN_U32("graphics/pokemon/dolphmon/sunny/anim_front.4bpp.smol");
     const u16 gMonPalette_DolphmonSunny[] = INCBIN_U16("graphics/pokemon/dolphmon/sunny/normal.gbapal");
     const u32 gMonBackPic_DolphmonSunny[] = INCBIN_U32("graphics/pokemon/dolphmon/sunny/back.4bpp.smol");
     const u16 gMonShinyPalette_DolphmonSunny[] = INCBIN_U16("graphics/pokemon/dolphmon/sunny/shiny.gbapal");
-    const u8 gMonIcon_DolphmonSunny[] = INCBIN_U8("graphics/pokemon/dolphmon/sunny/icon.4bpp");
 
     const u32 gMonFrontPic_DolphmonRainy[] = INCBIN_U32("graphics/pokemon/dolphmon/rainy/anim_front.4bpp.smol");
     const u16 gMonPalette_DolphmonRainy[] = INCBIN_U16("graphics/pokemon/dolphmon/rainy/normal.gbapal");
     const u32 gMonBackPic_DolphmonRainy[] = INCBIN_U32("graphics/pokemon/dolphmon/rainy/back.4bpp.smol");
     const u16 gMonShinyPalette_DolphmonRainy[] = INCBIN_U16("graphics/pokemon/dolphmon/rainy/shiny.gbapal");
-    const u8 gMonIcon_DolphmonRainy[] = INCBIN_U8("graphics/pokemon/dolphmon/rainy/icon.4bpp");
 
     const u32 gMonFrontPic_DolphmonSnowy[] = INCBIN_U32("graphics/pokemon/dolphmon/snowy/anim_front.4bpp.smol");
     const u16 gMonPalette_DolphmonSnowy[] = INCBIN_U16("graphics/pokemon/dolphmon/snowy/normal.gbapal");
     const u32 gMonBackPic_DolphmonSnowy[] = INCBIN_U32("graphics/pokemon/dolphmon/snowy/back.4bpp.smol");
     const u16 gMonShinyPalette_DolphmonSnowy[] = INCBIN_U16("graphics/pokemon/dolphmon/snowy/shiny.gbapal");
+#else
+    const u32 gMonFrontPic_DolphmonNormal[] = INCBIN_U32("graphics/pokemon/dolphmon/front_gba.4bpp.smol");
+    const u16 gMonPalette_DolphmonNormal[] = INCBIN_U16("graphics/pokemon/dolphmon/normal_gba.gbapal");
+    const u32 gMonBackPic_DolphmonNormal[] = INCBIN_U32("graphics/pokemon/dolphmon/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_DolphmonNormal[] = INCBIN_U16("graphics/pokemon/dolphmon/shiny_gba.gbapal");
+
+    const u32 gMonFrontPic_DolphmonSunny[] = INCBIN_U32("graphics/pokemon/dolphmon/sunny/front_gba.4bpp.smol");
+    const u16 gMonPalette_DolphmonSunny[] = INCBIN_U16("graphics/pokemon/dolphmon/sunny/normal_gba.gbapal");
+    const u32 gMonBackPic_DolphmonSunny[] = INCBIN_U32("graphics/pokemon/dolphmon/sunny/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_DolphmonSunny[] = INCBIN_U16("graphics/pokemon/dolphmon/sunny/shiny_gba.gbapal");
+
+    const u32 gMonFrontPic_DolphmonRainy[] = INCBIN_U32("graphics/pokemon/dolphmon/rainy/front_gba.4bpp.smol");
+    const u16 gMonPalette_DolphmonRainy[] = INCBIN_U16("graphics/pokemon/dolphmon/rainy/normal_gba.gbapal");
+    const u32 gMonBackPic_DolphmonRainy[] = INCBIN_U32("graphics/pokemon/dolphmon/rainy/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_DolphmonRainy[] = INCBIN_U16("graphics/pokemon/dolphmon/rainy/shiny_gba.gbapal");
+
+    const u32 gMonFrontPic_DolphmonSnowy[] = INCBIN_U32("graphics/pokemon/dolphmon/snowy/front_gba.4bpp.smol");
+    const u16 gMonPalette_DolphmonSnowy[] = INCBIN_U16("graphics/pokemon/dolphmon/snowy/normal_gba.gbapal");
+    const u32 gMonBackPic_DolphmonSnowy[] = INCBIN_U32("graphics/pokemon/dolphmon/snowy/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_DolphmonSnowy[] = INCBIN_U16("graphics/pokemon/dolphmon/snowy/shiny_gba.gbapal");
+#endif //P_GBA_STYLE_SPECIES_GFX
+#if !P_GBA_STYLE_SPECIES_ICONS
+    const u8 gMonIcon_DolphmonNormal[] = INCBIN_U8("graphics/pokemon/dolphmon/icon.4bpp");
+#else
+    const u8 gMonIcon_DolphmonNormal[] = INCBIN_U8("graphics/pokemon/dolphmon/icon_gba.4bpp");
+#endif //P_GBA_STYLE_SPECIES_ICONS
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Dolphmon[] = INCBIN_U8("graphics/pokemon/dolphmon/footprint.1bpp");
+#endif //P_FOOTPRINTS
+
+    const u8 gMonIcon_DolphmonSunny[] = INCBIN_U8("graphics/pokemon/dolphmon/sunny/icon.4bpp");
+    const u8 gMonIcon_DolphmonRainy[] = INCBIN_U8("graphics/pokemon/dolphmon/rainy/icon.4bpp");
     const u8 gMonIcon_DolphmonSnowy[] = INCBIN_U8("graphics/pokemon/dolphmon/snowy/icon.4bpp");
 
 #if OW_POKEMON_OBJECT_EVENTS
@@ -13943,11 +13985,42 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u16 gMonPalette_GesomonNormal[] = INCBIN_U16("graphics/pokemon/gesomon/normal.gbapal");
     const u32 gMonBackPic_GesomonNormal[] = INCBIN_U32("graphics/pokemon/gesomon/back.4bpp.smol");
     const u16 gMonShinyPalette_GesomonNormal[] = INCBIN_U16("graphics/pokemon/gesomon/shiny.gbapal");
+
+    const u32 gMonFrontPic_GesomonAttack[] = INCBIN_U32("graphics/pokemon/gesomon/attack/anim_front.4bpp.smol");
+    const u16 gMonPalette_GesomonAttack[] = INCBIN_U16("graphics/pokemon/gesomon/attack/normal.gbapal");
+    const u32 gMonBackPic_GesomonAttack[] = INCBIN_U32("graphics/pokemon/gesomon/attack/back.4bpp.smol");
+    const u16 gMonShinyPalette_GesomonAttack[] = INCBIN_U16("graphics/pokemon/gesomon/attack/shiny.gbapal");
+
+    const u32 gMonFrontPic_GesomonDefense[] = INCBIN_U32("graphics/pokemon/gesomon/defense/anim_front.4bpp.smol");
+    const u16 gMonPalette_GesomonDefense[] = INCBIN_U16("graphics/pokemon/gesomon/defense/normal.gbapal");
+    const u32 gMonBackPic_GesomonDefense[] = INCBIN_U32("graphics/pokemon/gesomon/defense/back.4bpp.smol");
+    const u16 gMonShinyPalette_GesomonDefense[] = INCBIN_U16("graphics/pokemon/gesomon/defense/shiny.gbapal");
+
+    const u32 gMonFrontPic_GesomonSpeed[] = INCBIN_U32("graphics/pokemon/gesomon/speed/anim_front.4bpp.smol");
+    const u16 gMonPalette_GesomonSpeed[] = INCBIN_U16("graphics/pokemon/gesomon/speed/normal.gbapal");
+    const u32 gMonBackPic_GesomonSpeed[] = INCBIN_U32("graphics/pokemon/gesomon/speed/back.4bpp.smol");
+    const u16 gMonShinyPalette_GesomonSpeed[] = INCBIN_U16("graphics/pokemon/gesomon/speed/shiny.gbapal");
+
 #else
     const u32 gMonFrontPic_GesomonNormal[] = INCBIN_U32("graphics/pokemon/gesomon/anim_front_gba.4bpp.smol");
     const u16 gMonPalette_GesomonNormal[] = INCBIN_U16("graphics/pokemon/gesomon/normal_gba.gbapal");
     const u32 gMonBackPic_GesomonNormal[] = INCBIN_U32("graphics/pokemon/gesomon/back_gba.4bpp.smol");
     const u16 gMonShinyPalette_GesomonNormal[] = INCBIN_U16("graphics/pokemon/gesomon/shiny_gba.gbapal");
+
+    const u32 gMonFrontPic_GesomonAttack[] = INCBIN_U32("graphics/pokemon/gesomon/attack/front_gba.4bpp.smol");
+    const u16 gMonPalette_GesomonAttack[] = INCBIN_U16("graphics/pokemon/gesomon/attack/normal_gba.gbapal");
+    const u32 gMonBackPic_GesomonAttack[] = INCBIN_U32("graphics/pokemon/gesomon/attack/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_GesomonAttack[] = INCBIN_U16("graphics/pokemon/gesomon/attack/shiny_gba.gbapal");
+
+    const u32 gMonFrontPic_GesomonDefense[] = INCBIN_U32("graphics/pokemon/gesomon/defense/front_gba.4bpp.smol");
+    const u16 gMonPalette_GesomonDefense[] = INCBIN_U16("graphics/pokemon/gesomon/defense/normal_gba.gbapal");
+    const u32 gMonBackPic_GesomonDefense[] = INCBIN_U32("graphics/pokemon/gesomon/defense/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_GesomonDefense[] = INCBIN_U16("graphics/pokemon/gesomon/defense/shiny_gba.gbapal");
+
+    const u32 gMonFrontPic_GesomonSpeed[] = INCBIN_U32("graphics/pokemon/gesomon/speed/front_gba.4bpp.smol");
+    const u16 gMonPalette_GesomonSpeed[] = INCBIN_U16("graphics/pokemon/gesomon/speed/normal_gba.gbapal");
+    const u32 gMonBackPic_GesomonSpeed[] = INCBIN_U32("graphics/pokemon/gesomon/speed/back_gba.4bpp.smol");
+    const u16 gMonShinyPalette_GesomonSpeed[] = INCBIN_U16("graphics/pokemon/gesomon/speed/shiny_gba.gbapal");
 #endif //P_GBA_STYLE_SPECIES_GFX
 #if !P_GBA_STYLE_SPECIES_ICONS
     const u8 gMonIcon_GesomonNormal[] = INCBIN_U8("graphics/pokemon/gesomon/icon.4bpp");
@@ -13958,22 +14031,8 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
     const u8 gMonFootprint_Gesomon[] = INCBIN_U8("graphics/pokemon/gesomon/footprint.1bpp");
 #endif //P_FOOTPRINTS
 
-    const u32 gMonFrontPic_GesomonAttack[] = INCBIN_U32("graphics/pokemon/gesomon/attack/anim_front.4bpp.smol");
-    const u16 gMonPalette_GesomonAttack[] = INCBIN_U16("graphics/pokemon/gesomon/attack/normal.gbapal");
-    const u32 gMonBackPic_GesomonAttack[] = INCBIN_U32("graphics/pokemon/gesomon/attack/back.4bpp.smol");
-    const u16 gMonShinyPalette_GesomonAttack[] = INCBIN_U16("graphics/pokemon/gesomon/attack/shiny.gbapal");
     const u8 gMonIcon_GesomonAttack[] = INCBIN_U8("graphics/pokemon/gesomon/attack/icon.4bpp");
-
-    const u32 gMonFrontPic_GesomonDefense[] = INCBIN_U32("graphics/pokemon/gesomon/defense/anim_front.4bpp.smol");
-    const u16 gMonPalette_GesomonDefense[] = INCBIN_U16("graphics/pokemon/gesomon/defense/normal.gbapal");
-    const u32 gMonBackPic_GesomonDefense[] = INCBIN_U32("graphics/pokemon/gesomon/defense/back.4bpp.smol");
-    const u16 gMonShinyPalette_GesomonDefense[] = INCBIN_U16("graphics/pokemon/gesomon/defense/shiny.gbapal");
     const u8 gMonIcon_GesomonDefense[] = INCBIN_U8("graphics/pokemon/gesomon/defense/icon.4bpp");
-
-    const u32 gMonFrontPic_GesomonSpeed[] = INCBIN_U32("graphics/pokemon/gesomon/speed/anim_front.4bpp.smol");
-    const u16 gMonPalette_GesomonSpeed[] = INCBIN_U16("graphics/pokemon/gesomon/speed/normal.gbapal");
-    const u32 gMonBackPic_GesomonSpeed[] = INCBIN_U32("graphics/pokemon/gesomon/speed/back.4bpp.smol");
-    const u16 gMonShinyPalette_GesomonSpeed[] = INCBIN_U16("graphics/pokemon/gesomon/speed/shiny.gbapal");
     const u8 gMonIcon_GesomonSpeed[] = INCBIN_U8("graphics/pokemon/gesomon/speed/icon.4bpp");
 
 #if OW_POKEMON_OBJECT_EVENTS
@@ -19328,11 +19387,11 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 
-    const u32 gMonFrontPic_SaberleomonIcySnow[] = INCBIN_U32("graphics/pokemon/saberleomon/anim_front.4bpp.smol");
-    const u16 gMonPalette_SaberleomonIcySnow[] = INCBIN_U16("graphics/pokemon/saberleomon/normal.gbapal");
-    const u32 gMonBackPic_SaberleomonIcySnow[] = INCBIN_U32("graphics/pokemon/saberleomon/back.4bpp.smol");
-    const u16 gMonShinyPalette_SaberleomonIcySnow[] = INCBIN_U16("graphics/pokemon/saberleomon/shiny.gbapal");
-    const u8 gMonIcon_SaberleomonIcySnow[] = INCBIN_U8("graphics/pokemon/saberleomon/meadow/icon.4bpp");
+    const u32 gMonFrontPic_Saberleomon[] = INCBIN_U32("graphics/pokemon/saberleomon/anim_front.4bpp.smol");
+    const u16 gMonPalette_Saberleomon[] = INCBIN_U16("graphics/pokemon/saberleomon/normal.gbapal");
+    const u32 gMonBackPic_Saberleomon[] = INCBIN_U32("graphics/pokemon/saberleomon/back.4bpp.smol");
+    const u16 gMonShinyPalette_Saberleomon[] = INCBIN_U16("graphics/pokemon/saberleomon/shiny.gbapal");
+    const u8 gMonIcon_Saberleomon[] = INCBIN_U8("graphics/pokemon/saberleomon/icon.4bpp");
 #if P_FOOTPRINTS
     const u8 gMonFootprint_Saberleomon[] = INCBIN_U8("graphics/pokemon/saberleomon/footprint.1bpp");
 #endif //P_FOOTPRINTS
@@ -20140,19 +20199,19 @@ const u32 gObjectEventPic_Substitute[] = INCBIN_COMP("graphics/pokemon/question_
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 
-    const u32 gMonFrontPic_Dragalge[] = INCBIN_U32("graphics/pokemon/dragalge/anim_front.4bpp.smol");
-    const u16 gMonPalette_Dragalge[] = INCBIN_U16("graphics/pokemon/dragalge/normal.gbapal");
-    const u32 gMonBackPic_Dragalge[] = INCBIN_U32("graphics/pokemon/dragalge/back.4bpp.smol");
-    const u16 gMonShinyPalette_Dragalge[] = INCBIN_U16("graphics/pokemon/dragalge/shiny.gbapal");
-    const u8 gMonIcon_Dragalge[] = INCBIN_U8("graphics/pokemon/dragalge/icon.4bpp");
+    const u32 gMonFrontPic_Cthyllamon[] = INCBIN_U32("graphics/pokemon/cthyllamon/anim_front.4bpp.smol");
+    const u16 gMonPalette_Cthyllamon[] = INCBIN_U16("graphics/pokemon/cthyllamon/normal.gbapal");
+    const u32 gMonBackPic_Cthyllamon[] = INCBIN_U32("graphics/pokemon/cthyllamon/back.4bpp.smol");
+    const u16 gMonShinyPalette_Cthyllamon[] = INCBIN_U16("graphics/pokemon/cthyllamon/shiny.gbapal");
+    const u8 gMonIcon_Cthyllamon[] = INCBIN_U8("graphics/pokemon/cthyllamon/icon.4bpp");
 #if P_FOOTPRINTS
-    const u8 gMonFootprint_Dragalge[] = INCBIN_U8("graphics/pokemon/dragalge/footprint.1bpp");
+    const u8 gMonFootprint_Cthyllamon[] = INCBIN_U8("graphics/pokemon/cthyllamon/footprint.1bpp");
 #endif //P_FOOTPRINTS
 #if OW_POKEMON_OBJECT_EVENTS
-    const u32 gObjectEventPic_Dragalge[] = INCBIN_COMP("graphics/pokemon/dragalge/overworld.4bpp");
+    const u32 gObjectEventPic_Cthyllamon[] = INCBIN_COMP("graphics/pokemon/cthyllamon/overworld.4bpp");
 #if OW_PKMN_OBJECTS_SHARE_PALETTES == FALSE
-    const u16 gOverworldPalette_Dragalge[] = INCBIN_U16("graphics/pokemon/dragalge/overworld_normal.gbapal");
-    const u16 gShinyOverworldPalette_Dragalge[] = INCBIN_U16("graphics/pokemon/dragalge/overworld_shiny.gbapal");
+    const u16 gOverworldPalette_Cthyllamon[] = INCBIN_U16("graphics/pokemon/cthyllamon/overworld_normal.gbapal");
+    const u16 gShinyOverworldPalette_Cthyllamon[] = INCBIN_U16("graphics/pokemon/cthyllamon/overworld_shiny.gbapal");
 #endif //OW_PKMN_OBJECTS_SHARE_PALETTES
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_ZANBAMON

@@ -208,7 +208,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Agumon_06,
         .shinyPalette = gMonShinyPalette_Agumon_06,
         .iconSprite = gMonIcon_Agumon_06,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-1, 6, SHADOW_SIZE_M)
         FOOTPRINT(Agumon_06)
@@ -281,7 +281,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Agumon_expert,
         .shinyPalette = gMonShinyPalette_Agumon_expert,
         .iconSprite = gMonIcon_Agumon_expert,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(6, 6, SHADOW_SIZE_M)
         FOOTPRINT(Agumon_expert)
@@ -481,7 +481,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Salamon,
         .shinyPalette = gMonShinyPalette_Salamon,
         .iconSprite = gMonIcon_Salamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, 4, SHADOW_SIZE_S)
         FOOTPRINT(Salamon)
@@ -559,7 +559,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Agumon_x,
         .shinyPalette = gMonShinyPalette_Agumon_x,
         .iconSprite = gMonIcon_Agumon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 8, SHADOW_SIZE_M)
         FOOTPRINT(Agumon_x)
@@ -638,7 +638,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Angoramon,
         .shinyPalette = gMonShinyPalette_Angoramon,
         .iconSprite = gMonIcon_Angoramon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 13, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Angoramon)
@@ -711,7 +711,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Salamon_x,
         .shinyPalette = gMonShinyPalette_Salamon_x,
         .iconSprite = gMonIcon_Salamon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 7, SHADOW_SIZE_L)
         FOOTPRINT(Salamon_x)
@@ -784,7 +784,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Arcadiamon_rookie,
         .shinyPalette = gMonShinyPalette_Arcadiamon_rookie,
         .iconSprite = gMonIcon_Arcadiamon_rookie,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 6, SHADOW_SIZE_M)
         FOOTPRINT(Arcadiamon_rookie)
@@ -936,7 +936,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Argomon_rookie,
         .shinyPalette = gMonShinyPalette_Argomon_rookie,
         .iconSprite = gMonIcon_Argomon_rookie,
-        .iconPalIndex = 2,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 15, SHADOW_SIZE_S)
         FOOTPRINT(Argomon_rookie)
@@ -1164,7 +1164,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Aruraumon,
         .shinyPalette = gMonShinyPalette_Aruraumon,
         .iconSprite = gMonIcon_Aruraumon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_AruraumonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 40),
@@ -1247,7 +1247,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Bakomon,
         .shinyPalette = gMonShinyPalette_Bakomon,
         .iconSprite = gMonIcon_Bakomon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_BakomonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 56),
@@ -1490,7 +1490,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Bearmon,
         .shinyPalette = gMonShinyPalette_Bearmon,
         .iconSprite = gMonIcon_Bearmon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 4, SHADOW_SIZE_L)
         FOOTPRINT(Bearmon)
@@ -1562,7 +1562,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Shoutmon,
         .shinyPalette = gMonShinyPalette_Shoutmon,
         .iconSprite = gMonIcon_Shoutmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 8, SHADOW_SIZE_L)
         FOOTPRINT(Shoutmon)
@@ -1638,7 +1638,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Betamon,
         .shinyPalette = gMonShinyPalette_Betamon,
         .iconSprite = gMonIcon_Betamon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 0, SHADOW_SIZE_L)
         FOOTPRINT(Betamon)
@@ -1798,7 +1798,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Betamon_x,
         .shinyPalette = gMonShinyPalette_Betamon_x,
         .iconSprite = gMonIcon_Betamon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 2,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Betamon_x)
@@ -2020,7 +2020,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Blackagumon,
         .shinyPalette = gMonShinyPalette_Blackagumon,
         .iconSprite = gMonIcon_Blackagumon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 7, SHADOW_SIZE_M)
         FOOTPRINT(Blackagumon)
@@ -2172,7 +2172,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Blackagumon_x,
         .shinyPalette = gMonShinyPalette_Blackagumon_x,
         .iconSprite = gMonIcon_Blackagumon_x,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_Blackagumon_xF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 40),
@@ -2347,7 +2347,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Blackguilmon,
         .shinyPalette = gMonShinyPalette_Blackguilmon,
         .iconSprite = gMonIcon_Blackguilmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 2, SHADOW_SIZE_M)
         FOOTPRINT(Blackguilmon)
@@ -2419,7 +2419,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Bokomon,
         .shinyPalette = gMonShinyPalette_Bokomon,
         .iconSprite = gMonIcon_Bokomon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 7, SHADOW_SIZE_L)
         FOOTPRINT(Bokomon)
@@ -2574,7 +2574,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Bulucomon,
         .shinyPalette = gMonShinyPalette_Bulucomon,
         .iconSprite = gMonIcon_Bulucomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 7, SHADOW_SIZE_M)
         FOOTPRINT(Bulucomon)
@@ -2785,7 +2785,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Burgermon,
         .shinyPalette = gMonShinyPalette_Burgermon,
         .iconSprite = gMonIcon_Burgermon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 2,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_BurgermonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 64),
@@ -3092,7 +3092,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Sangomon,
         .shinyPalette = gMonShinyPalette_Sangomon,
         .iconSprite = gMonIcon_Sangomon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(-1, 0, SHADOW_SIZE_S)
         FOOTPRINT(Sangomon)
@@ -3166,7 +3166,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Bushiagumon,
         .shinyPalette = gMonShinyPalette_Bushiagumon,
         .iconSprite = gMonIcon_Bushiagumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 3, SHADOW_SIZE_L)
         FOOTPRINT(Bushiagumon)
@@ -3315,7 +3315,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Candlemon,
         .shinyPalette = gMonShinyPalette_Candlemon,
         .iconSprite = gMonIcon_Candlemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 9, SHADOW_SIZE_L)
         FOOTPRINT(Candlemon)
@@ -3465,7 +3465,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Shadowtoyagumon,
         .shinyPalette = gMonShinyPalette_Shadowtoyagumon,
         .iconSprite = gMonIcon_Shadowtoyagumon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, 2, SHADOW_SIZE_S)
         FOOTPRINT(Shadowtoyagumon)
@@ -3684,7 +3684,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Chuuchuumon,
         .shinyPalette = gMonShinyPalette_Chuuchuumon,
         .iconSprite = gMonIcon_Chuuchuumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(5, 7, SHADOW_SIZE_L)
         FOOTPRINT(Chuuchuumon)
@@ -4113,7 +4113,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Clearagumon,
         .shinyPalette = gMonShinyPalette_Clearagumon,
         .iconSprite = gMonIcon_Clearagumon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_ClearagumonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
@@ -4357,7 +4357,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Coronamon,
         .shinyPalette = gMonShinyPalette_Coronamon,
         .iconSprite = gMonIcon_Coronamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 8, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Coronamon)
@@ -4493,7 +4493,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Crabmon,
         .shinyPalette = gMonShinyPalette_Crabmon,
         .iconSprite = gMonIcon_Crabmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(0, -4, SHADOW_SIZE_M)
         FOOTPRINT(Crabmon)
@@ -4568,7 +4568,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Crabmon_x,
         .shinyPalette = gMonShinyPalette_Crabmon_x,
         .iconSprite = gMonIcon_Crabmon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_Crabmon_xF,
         .frontPicSizeFemale = MON_COORDS_SIZE(40, 48),
@@ -4789,7 +4789,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Cutemon,
         .shinyPalette = gMonShinyPalette_Cutemon,
         .iconSprite = gMonIcon_Cutemon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-4, 3, SHADOW_SIZE_M)
         FOOTPRINT(Cutemon)
@@ -4860,7 +4860,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Demidevimon,
         .shinyPalette = gMonShinyPalette_Demidevimon,
         .iconSprite = gMonIcon_Demidevimon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 3,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 1, SHADOW_SIZE_L)
         FOOTPRINT(Demidevimon)
@@ -4931,7 +4931,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Damemon,
         .shinyPalette = gMonShinyPalette_Damemon,
         .iconSprite = gMonIcon_Damemon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 2, SHADOW_SIZE_M)
         FOOTPRINT(Damemon)
@@ -5000,7 +5000,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kunemon,
         .shinyPalette = gMonShinyPalette_Kunemon,
         .iconSprite = gMonIcon_Kunemon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 4, SHADOW_SIZE_M)
         FOOTPRINT(Kunemon)
@@ -5349,7 +5349,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Dokunemon,
         .shinyPalette = gMonShinyPalette_Dokunemon,
         .iconSprite = gMonIcon_Dokunemon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, -2, SHADOW_SIZE_S)
         FOOTPRINT(Dokunemon)
@@ -5578,7 +5578,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Dondokomon,
         .shinyPalette = gMonShinyPalette_Dondokomon,
         .iconSprite = gMonIcon_Dondokomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(-2, -2, SHADOW_SIZE_S)
         FOOTPRINT(Dondokomon)
@@ -5650,7 +5650,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Dorumon,
         .shinyPalette = gMonShinyPalette_Dorumon,
         .iconSprite = gMonIcon_Dorumon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 4, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Dorumon)
@@ -5875,7 +5875,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Dracmon,
         .shinyPalette = gMonShinyPalette_Dracmon,
         .iconSprite = gMonIcon_Dracmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 16, SHADOW_SIZE_M)
         FOOTPRINT(Dracmon)
@@ -6092,7 +6092,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Dracomon,
         .shinyPalette = gMonShinyPalette_Dracomon,
         .iconSprite = gMonIcon_Dracomon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 3,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 9, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Dracomon)
@@ -6231,7 +6231,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Dracomon_x,
         .shinyPalette = gMonShinyPalette_Dracomon_x,
         .iconSprite = gMonIcon_Dracomon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 10, SHADOW_SIZE_M)
         FOOTPRINT(Dracomon_x)
@@ -6766,7 +6766,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Elecmon_violet,
         .shinyPalette = gMonShinyPalette_Elecmon_violet,
         .iconSprite = gMonIcon_Elecmon_violet,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 10, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Elecmon_violet)
@@ -6908,7 +6908,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Agumon_fake_expert,
         .shinyPalette = gMonShinyPalette_Agumon_fake_expert,
         .iconSprite = gMonIcon_Agumon_fake_expert,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(6, 12, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Agumon_fake_expert)
@@ -7130,7 +7130,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Falcomon,
         .shinyPalette = gMonShinyPalette_Falcomon,
         .iconSprite = gMonIcon_Falcomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 13, SHADOW_SIZE_S)
         FOOTPRINT(Falcomon)
@@ -7205,7 +7205,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Falcomon_06,
         .shinyPalette = gMonShinyPalette_Falcomon_06,
         .iconSprite = gMonIcon_Falcomon_06,
-        .iconPalIndex = 1,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(-1, 2, SHADOW_SIZE_S)
         FOOTPRINT(Falcomon_06)
@@ -7274,7 +7274,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Fanbeemon,
         .shinyPalette = gMonShinyPalette_Fanbeemon,
         .iconSprite = gMonIcon_Fanbeemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 10, SHADOW_SIZE_M)
         FOOTPRINT(Fanbeemon)
@@ -7342,7 +7342,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Flamemon,
         .shinyPalette = gMonShinyPalette_Flamemon,
         .iconSprite = gMonIcon_Flamemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 5,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_FlamemonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 64),
@@ -7429,7 +7429,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Floramon,
         .shinyPalette = gMonShinyPalette_Floramon,
         .iconSprite = gMonIcon_Floramon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 3,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, -1, SHADOW_SIZE_S)
         FOOTPRINT(Floramon)
@@ -7499,7 +7499,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gabumon,
         .shinyPalette = gMonShinyPalette_Gabumon,
         .iconSprite = gMonIcon_Gabumon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 3,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 9, SHADOW_SIZE_M)
         FOOTPRINT(Gabumon)
@@ -7580,7 +7580,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gabumon_x,
         .shinyPalette = gMonShinyPalette_Gabumon_x,
         .iconSprite = gMonIcon_Gabumon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 3,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(4, 14, SHADOW_SIZE_L)
         FOOTPRINT(Gabumon_x)
@@ -7794,7 +7794,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gaomon,
         .shinyPalette = gMonShinyPalette_Gaomon,
         .iconSprite = gMonIcon_Gaomon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 8, SHADOW_SIZE_M)
         FOOTPRINT(Gaomon)
@@ -7865,7 +7865,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gaossmon,
         .shinyPalette = gMonShinyPalette_Gaossmon,
         .iconSprite = gMonIcon_Gaossmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 11, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Gaossmon)
@@ -7938,7 +7938,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gazimon,
         .shinyPalette = gMonShinyPalette_Gazimon,
         .iconSprite = gMonIcon_Gazimon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 11, SHADOW_SIZE_S)
         FOOTPRINT(Gazimon)
@@ -8009,7 +8009,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gazimon_x,
         .shinyPalette = gMonShinyPalette_Gazimon_x,
         .iconSprite = gMonIcon_Gazimon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 9, SHADOW_SIZE_M)
         FOOTPRINT(Gazimon_x)
@@ -8091,7 +8091,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Ghostmon,
         .shinyPalette = gMonShinyPalette_Ghostmon,
         .iconSprite = gMonIcon_Ghostmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 18, SHADOW_SIZE_S)
         FOOTPRINT(Ghostmon)
@@ -8161,7 +8161,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gizamon,
         .shinyPalette = gMonShinyPalette_Gizamon,
         .iconSprite = gMonIcon_Gizamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, -1, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Gizamon)
@@ -8233,7 +8233,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gizumon,
         .shinyPalette = gMonShinyPalette_Gizumon,
         .iconSprite = gMonIcon_Gizumon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 5,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_GizumonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 48),
@@ -8319,7 +8319,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Goblimon,
         .shinyPalette = gMonShinyPalette_Goblimon,
         .iconSprite = gMonIcon_Goblimon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_GoblimonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
@@ -8408,7 +8408,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gomamon,
         .shinyPalette = gMonShinyPalette_Gomamon,
         .iconSprite = gMonIcon_Gomamon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, -8, SHADOW_SIZE_M)
         FOOTPRINT(Gomamon)
@@ -8482,7 +8482,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gomamon_x,
         .shinyPalette = gMonShinyPalette_Gomamon_x,
         .iconSprite = gMonIcon_Gomamon_x,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 3, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Gomamon_x)
@@ -8569,7 +8569,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gotsumon,
         .shinyPalette = gMonShinyPalette_Gotsumon,
         .iconSprite = gMonIcon_Gotsumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-3, 14, SHADOW_SIZE_M)
         FOOTPRINT(Gotsumon)
@@ -8644,7 +8644,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gotsumon_x,
         .shinyPalette = gMonShinyPalette_Gotsumon_x,
         .iconSprite = gMonIcon_Gotsumon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 1, SHADOW_SIZE_M)
         FOOTPRINT(Gotsumon_x)
@@ -8797,7 +8797,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Hagurumon,
         .shinyPalette = gMonShinyPalette_Hagurumon,
         .iconSprite = gMonIcon_Hagurumon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(-1, -3, SHADOW_SIZE_S)
         FOOTPRINT(Hagurumon)
@@ -8870,7 +8870,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Hagurumon_x,
         .shinyPalette = gMonShinyPalette_Hagurumon_x,
         .iconSprite = gMonIcon_Hagurumon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 6, SHADOW_SIZE_S)
         FOOTPRINT(Hagurumon_x)
@@ -9113,7 +9113,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Herissmon,
         .shinyPalette = gMonShinyPalette_Herissmon,
         .iconSprite = gMonIcon_Herissmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 1,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_HerissmonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(40, 56),
@@ -9200,7 +9200,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Hyokomon,
         .shinyPalette = gMonShinyPalette_Hyokomon,
         .iconSprite = gMonIcon_Hyokomon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(1, 1, SHADOW_SIZE_M)
         FOOTPRINT(Hyokomon)
@@ -9344,7 +9344,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Impmon,
         .shinyPalette = gMonShinyPalette_Impmon,
         .iconSprite = gMonIcon_Impmon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 11, SHADOW_SIZE_M)
         FOOTPRINT(Impmon)
@@ -9492,7 +9492,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Jazamon,
         .shinyPalette = gMonShinyPalette_Jazamon,
         .iconSprite = gMonIcon_Jazamon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(-2, 0, SHADOW_SIZE_S)
         FOOTPRINT(Jazamon)
@@ -9712,7 +9712,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Junkmon,
         .shinyPalette = gMonShinyPalette_Junkmon,
         .iconSprite = gMonIcon_Junkmon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 5,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_JunkmonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
@@ -9876,7 +9876,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Keramon_x,
         .shinyPalette = gMonShinyPalette_Keramon_x,
         .iconSprite = gMonIcon_Keramon_x,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 10, SHADOW_SIZE_S)
         FOOTPRINT(Keramon_x)
@@ -9949,7 +9949,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kodokugumon,
         .shinyPalette = gMonShinyPalette_Kodokugumon,
         .iconSprite = gMonIcon_Kodokugumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-2, 11, SHADOW_SIZE_S)
         FOOTPRINT(Kodokugumon)
@@ -10019,7 +10019,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kokabuterimon,
         .shinyPalette = gMonShinyPalette_Kokabuterimon,
         .iconSprite = gMonIcon_Kokabuterimon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KokabuterimonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(32, 64),
@@ -10263,7 +10263,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kokuwamon_x,
         .shinyPalette = gMonShinyPalette_Kokuwamon_x,
         .iconSprite = gMonIcon_Kokuwamon_x,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 6, SHADOW_SIZE_S)
         FOOTPRINT(Kokuwamon_x)
@@ -10522,7 +10522,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kudamon,
         .shinyPalette = gMonShinyPalette_Kudamon,
         .iconSprite = gMonIcon_Kudamon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KudamonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(40, 32),
@@ -10823,7 +10823,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Lalamon,
         .shinyPalette = gMonShinyPalette_Lalamon,
         .iconSprite = gMonIcon_Lalamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_LalamonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 40),
@@ -10987,7 +10987,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Loogamon,
         .shinyPalette = gMonShinyPalette_Loogamon,
         .iconSprite = gMonIcon_Loogamon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 10, SHADOW_SIZE_S)
         FOOTPRINT(Loogamon)
@@ -11289,7 +11289,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Lucemon,
         .shinyPalette = gMonShinyPalette_Lucemon,
         .iconSprite = gMonIcon_Lucemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_LucemonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 64),
@@ -11444,7 +11444,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Ludomon,
         .shinyPalette = gMonShinyPalette_Ludomon,
         .iconSprite = gMonIcon_Ludomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(0, 2, SHADOW_SIZE_S)
         FOOTPRINT(Ludomon)
@@ -11516,7 +11516,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Lunamon,
         .shinyPalette = gMonShinyPalette_Lunamon,
         .iconSprite = gMonIcon_Lunamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 6, SHADOW_SIZE_L)
         FOOTPRINT(Lunamon)
@@ -11590,7 +11590,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Luxmon,
         .shinyPalette = gMonShinyPalette_Luxmon,
         .iconSprite = gMonIcon_Luxmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, -4, SHADOW_SIZE_M)
         FOOTPRINT(Luxmon)
@@ -11866,7 +11866,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Modokibetamon,
         .shinyPalette = gMonShinyPalette_Modokibetamon,
         .iconSprite = gMonIcon_Modokibetamon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-1, 1, SHADOW_SIZE_S)
         FOOTPRINT(Modokibetamon)
@@ -11935,7 +11935,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Monitamon,
         .shinyPalette = gMonShinyPalette_Monitamon,
         .iconSprite = gMonIcon_Monitamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 10, SHADOW_SIZE_L)
         FOOTPRINT(Monitamon)
@@ -12226,7 +12226,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Morphomon,
         .shinyPalette = gMonShinyPalette_Morphomon,
         .iconSprite = gMonIcon_Morphomon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(1, 3, SHADOW_SIZE_M)
         FOOTPRINT(Morphomon)
@@ -12302,7 +12302,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Muchomon,
         .shinyPalette = gMonShinyPalette_Muchomon,
         .iconSprite = gMonIcon_Muchomon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 2 : 0,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_MuchomonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
@@ -12466,7 +12466,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Mushroomon,
         .shinyPalette = gMonShinyPalette_Mushroomon,
         .iconSprite = gMonIcon_Mushroomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_MushroomonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 48),
@@ -12848,7 +12848,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Otamamon,
         .shinyPalette = gMonShinyPalette_Otamamon,
         .iconSprite = gMonIcon_Otamamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_OtamamonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
@@ -13202,7 +13202,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Palmon,
         .shinyPalette = gMonShinyPalette_Palmon,
         .iconSprite = gMonIcon_Palmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-1, -9, SHADOW_SIZE_M)
         FOOTPRINT(Palmon)
@@ -13276,7 +13276,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Palmon_x,
         .shinyPalette = gMonShinyPalette_Palmon_x,
         .iconSprite = gMonIcon_Palmon_x,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_Palmon_xF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
@@ -13676,7 +13676,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Pawnchessmon_black,
         .shinyPalette = gMonShinyPalette_Pawnchessmon_black,
         .iconSprite = gMonIcon_Pawnchessmon_black,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 0, SHADOW_SIZE_S)
         FOOTPRINT(Pawnchessmon_black)
@@ -13749,7 +13749,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Pawnchessmon_white,
         .shinyPalette = gMonShinyPalette_Pawnchessmon_white,
         .iconSprite = gMonIcon_Pawnchessmon_white,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_Pawnchessmon_whiteF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 48),
@@ -13832,7 +13832,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Penguinmon,
         .shinyPalette = gMonShinyPalette_Penguinmon,
         .iconSprite = gMonIcon_Penguinmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 7, SHADOW_SIZE_M)
         FOOTPRINT(Penguinmon)
@@ -13977,7 +13977,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Petitmamon,
         .shinyPalette = gMonShinyPalette_Petitmamon,
         .iconSprite = gMonIcon_Petitmamon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 8, SHADOW_SIZE_M)
         FOOTPRINT(Petitmamon)
@@ -14122,7 +14122,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Pillomon,
         .shinyPalette = gMonShinyPalette_Pillomon,
         .iconSprite = gMonIcon_Pillomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, 4, SHADOW_SIZE_M)
         FOOTPRINT(Pillomon)
@@ -14349,7 +14349,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Pulsemon,
         .shinyPalette = gMonShinyPalette_Pulsemon,
         .iconSprite = gMonIcon_Pulsemon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(3, -2, SHADOW_SIZE_M)
         FOOTPRINT(Pulsemon)
@@ -14648,7 +14648,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Shamanmon,
         .shinyPalette = gMonShinyPalette_Shamanmon,
         .iconSprite = gMonIcon_Shamanmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-3, 4, SHADOW_SIZE_M)
         FOOTPRINT(Shamanmon)
@@ -14721,7 +14721,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Snowagumon,
         .shinyPalette = gMonShinyPalette_Snowagumon,
         .iconSprite = gMonIcon_Snowagumon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-4, 7, SHADOW_SIZE_L)
         FOOTPRINT(Snowagumon)
@@ -14794,7 +14794,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Snowagumon_06,
         .shinyPalette = gMonShinyPalette_Snowagumon_06,
         .iconSprite = gMonIcon_Snowagumon_06,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 8, SHADOW_SIZE_L)
         FOOTPRINT(Snowagumon_06)
@@ -14867,7 +14867,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Snowgoblimon,
         .shinyPalette = gMonShinyPalette_Snowgoblimon,
         .iconSprite = gMonIcon_Snowgoblimon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 10, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Snowgoblimon)
@@ -14942,7 +14942,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Solarmon,
         .shinyPalette = gMonShinyPalette_Solarmon,
         .iconSprite = gMonIcon_Solarmon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, 3, SHADOW_SIZE_S)
         FOOTPRINT(Solarmon)
@@ -15013,7 +15013,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Soundbirdmon,
         .shinyPalette = gMonShinyPalette_Soundbirdmon,
         .iconSprite = gMonIcon_Soundbirdmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(3, 3, SHADOW_SIZE_S)
         FOOTPRINT(Soundbirdmon)
@@ -15083,7 +15083,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Spadamon,
         .shinyPalette = gMonShinyPalette_Spadamon,
         .iconSprite = gMonIcon_Spadamon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 4,
+        .iconPalIndex = 3,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(-1, 11, SHADOW_SIZE_L)
         FOOTPRINT(Spadamon)
@@ -15236,7 +15236,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Sparrowmon,
         .shinyPalette = gMonShinyPalette_Sparrowmon,
         .iconSprite = gMonIcon_Sparrowmon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(2, 17, SHADOW_SIZE_L)
         FOOTPRINT(Sparrowmon)
@@ -15386,7 +15386,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Strabimon,
         .shinyPalette = gMonShinyPalette_Strabimon,
         .iconSprite = gMonIcon_Strabimon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 14, SHADOW_SIZE_S)
         FOOTPRINT(Strabimon)
@@ -15536,7 +15536,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Swimmon,
         .shinyPalette = gMonShinyPalette_Swimmon,
         .iconSprite = gMonIcon_Swimmon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 1,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(1, 7, SHADOW_SIZE_M)
         FOOTPRINT(Swimmon)
@@ -15755,7 +15755,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Syakomon_x,
         .shinyPalette = gMonShinyPalette_Syakomon_x,
         .iconSprite = gMonIcon_Syakomon_x,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .backPicFemale = gMonBackPic_Syakomon_xF,
         .backPicSizeFemale = MON_COORDS_SIZE(40, 48),
@@ -15923,7 +15923,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Tentomon,
         .shinyPalette = gMonShinyPalette_Tentomon,
         .iconSprite = gMonIcon_Tentomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 4,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_TentomonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(56, 64),
@@ -16085,7 +16085,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Terriermon,
         .shinyPalette = gMonShinyPalette_Terriermon,
         .iconSprite = gMonIcon_Terriermon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(1, 1, SHADOW_SIZE_S)
         FOOTPRINT(Terriermon)
@@ -16164,7 +16164,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Terriermon_assistant,
         .shinyPalette = gMonShinyPalette_Terriermon_assistant,
         .iconSprite = gMonIcon_Terriermon_assistant,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-1, 7, SHADOW_SIZE_M)
         FOOTPRINT(Terriermon_assistant)
@@ -16236,7 +16236,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Terriermon_x,
         .shinyPalette = gMonShinyPalette_Terriermon_x,
         .iconSprite = gMonIcon_Terriermon_x,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(5, 7, SHADOW_SIZE_L)
         FOOTPRINT(Terriermon_x)
@@ -16303,7 +16303,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Terriermon_xMega,
         .shinyPalette = gMonShinyPalette_Terriermon_xMega,
         .iconSprite = gMonIcon_Terriermon_xMega,
-        .iconPalIndex = 0,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(6, 8, SHADOW_SIZE_XL_BATTLE_ONLY)
         FOOTPRINT(Terriermon_x)
@@ -16379,7 +16379,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Tinkermon,
         .shinyPalette = gMonShinyPalette_Tinkermon,
         .iconSprite = gMonIcon_Tinkermon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 5,
         .pokemonJumpType = PKMN_JUMP_TYPE_FAST,
         SHADOW(0, 2, SHADOW_SIZE_M)
         FOOTPRINT(Tinkermon)
@@ -16463,7 +16463,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Toyagumon,
         .shinyPalette = gMonShinyPalette_Toyagumon,
         .iconSprite = gMonIcon_Toyagumon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-4, 0, SHADOW_SIZE_M)
         FOOTPRINT(Toyagumon)
@@ -16537,7 +16537,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Tsukaimon,
         .shinyPalette = gMonShinyPalette_Tsukaimon,
         .iconSprite = gMonIcon_Tsukaimon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(-6, 0, SHADOW_SIZE_L)
         FOOTPRINT(Tsukaimon)
@@ -16968,7 +16968,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Vorvomon,
         .shinyPalette = gMonShinyPalette_Vorvomon,
         .iconSprite = gMonIcon_Vorvomon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_VorvomonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 56),
@@ -17053,7 +17053,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Minidekachimon,
         .shinyPalette = gMonShinyPalette_Minidekachimon,
         .iconSprite = gMonIcon_Minidekachimon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 3,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_MinidekachimonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 64),
@@ -17140,7 +17140,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Wormmon,
         .shinyPalette = gMonShinyPalette_Wormmon,
         .iconSprite = gMonIcon_Wormmon,
-        .iconPalIndex = 2,
+        .iconPalIndex = 4,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(2, 6, SHADOW_SIZE_S)
         FOOTPRINT(Wormmon)
@@ -17234,7 +17234,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Zenimon,
         .shinyPalette = gMonShinyPalette_Zenimon,
         .iconSprite = gMonIcon_Zenimon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 5,
+        .iconPalIndex = 1,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_ZenimonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(64, 48),
@@ -17323,7 +17323,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Guilmon_x,
         .shinyPalette = gMonShinyPalette_Guilmon_x,
         .iconSprite = gMonIcon_Guilmon_x,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 0 : 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(0, 0, SHADOW_SIZE_S)
         FOOTPRINT(Guilmon_x)
@@ -17618,7 +17618,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Kamemon,
         .shinyPalette = gMonShinyPalette_Kamemon,
         .iconSprite = gMonIcon_Kamemon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
 #if P_GENDER_DIFFERENCES
         .frontPicFemale = gMonFrontPic_KamemonF,
         .frontPicSizeFemale = MON_COORDS_SIZE(48, 56),
@@ -17716,7 +17716,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Impmon_x,
         .shinyPalette = gMonShinyPalette_Impmon_x,
         .iconSprite = gMonIcon_Impmon_x,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(0, 0, SHADOW_SIZE_S)
         FOOTPRINT(Impmon_x)
@@ -17792,7 +17792,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Hackmon,
         .shinyPalette = gMonShinyPalette_Hackmon,
         .iconSprite = gMonIcon_Hackmon,
-        .iconPalIndex = 1,
+        .iconPalIndex = 0,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(0, -3, SHADOW_SIZE_S)
         FOOTPRINT(Hackmon)
@@ -17868,7 +17868,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Gumdramon,
         .shinyPalette = gMonShinyPalette_Gumdramon,
         .iconSprite = gMonIcon_Gumdramon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NORMAL,
         SHADOW(0, -4, SHADOW_SIZE_S)
         FOOTPRINT(Gumdramon)
@@ -17939,7 +17939,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Zubamon,
         .shinyPalette = gMonShinyPalette_Zubamon,
         .iconSprite = gMonIcon_Zubamon,
-        .iconPalIndex = P_GBA_STYLE_SPECIES_ICONS ? 1 : 4,
+        .iconPalIndex = 1,
         .pokemonJumpType = PKMN_JUMP_TYPE_SLOW,
         SHADOW(2, -3, SHADOW_SIZE_S)
         FOOTPRINT(Zubamon)
