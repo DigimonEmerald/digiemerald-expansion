@@ -468,33 +468,6 @@ const u16 gFieldEffectObjectPalette_CaveDust[] = INCBIN_U16("graphics/field_effe
 
 const u32 gObjectEventPic_ApricornTree[] = INCBIN_U32("graphics/object_events/pics/misc/apricorn_tree.4bpp");
 
-const u32 gObjectEventPic_ApricornTree[] = INCBIN_U32("graphics/object_events/pics/misc/apricorn_tree.4bpp");
-
-const u32 gObjectEventPic_Izzy[] = INCBIN_U32("graphics/object_events/pics/people/izzy.4bpp");
-const u16 gObjectEventPal_Izzy[] = INCBIN_U16("graphics/object_events/palettes/izzy.gbapal");
-const u32 gObjectEventPic_Joe[] = INCBIN_U32("graphics/object_events/pics/people/joe.4bpp");
-const u16 gObjectEventPal_Joe[] = INCBIN_U16("graphics/object_events/palettes/joe.gbapal");
-const u32 gObjectEventPic_Matt[] = INCBIN_U32("graphics/object_events/pics/people/matt.4bpp");
-const u16 gObjectEventPal_Matt[] = INCBIN_U16("graphics/object_events/palettes/matt.gbapal");
-const u32 gObjectEventPic_Mimi[] = INCBIN_U32("graphics/object_events/pics/people/mimi.4bpp");
-const u16 gObjectEventPal_Mimi[] = INCBIN_U16("graphics/object_events/palettes/mimi.gbapal");
-const u32 gObjectEventPic_TK[] = INCBIN_U32("graphics/object_events/pics/people/tk.4bpp");
-const u16 gObjectEventPal_TK[] = INCBIN_U16("graphics/object_events/palettes/tk.gbapal");
-const u32 gObjectEventPic_Portal[] = INCBIN_U32("graphics/object_events/pics/misc/portal.4bpp");
-const u16 gObjectEventPal_Portal[] = INCBIN_U16("graphics/object_events/palettes/portal.gbapal");
-const u32 gObjectEventPic_Koromon_OW[] = INCBIN_U32("graphics/object_events/pics/people/koromon.4bpp");
-const u16 gObjectEventPal_Koromon_OW[] = INCBIN_U16("graphics/object_events/palettes/koromon.gbapal");
-const u32 gObjectEventPic_Nyaromon_OW[] = INCBIN_U32("graphics/object_events/pics/people/nyaromon.4bpp");
-const u16 gObjectEventPal_Nyaromon_OW[] = INCBIN_U16("graphics/object_events/palettes/nyaromon.gbapal");
-const u32 gObjectEventPic_Tanemon_OW[] = INCBIN_U32("graphics/object_events/pics/people/tanemon.4bpp");
-const u16 gObjectEventPal_Tanemon_OW[] = INCBIN_U16("graphics/object_events/palettes/tanemon.gbapal");
-const u32 gObjectEventPic_Kuwagamon_Shadow[] = INCBIN_U32("graphics/object_events/pics/misc/kuwagamon_shadow.4bpp");
-const u16 gObjectEventPal_Kuwagamon_Shadow[] = INCBIN_U16("graphics/object_events/palettes/kuwagamon_shadow.gbapal");
-const u32 gObjectEventPic_Tokomon_OW[] = INCBIN_U32("graphics/object_events/pics/people/tokomon.4bpp");
-const u16 gObjectEventPal_Tokomon_OW[] = INCBIN_U16("graphics/object_events/palettes/tokomon.gbapal");
-const u32 gObjectEventPic_Kuwagamon_OW[] = INCBIN_U32("graphics/object_events/pics/people/kuwagamon.4bpp");
-const u16 gObjectEventPal_Kuwagamon_OW[] = INCBIN_U16("graphics/object_events/palettes/kuwagamon.gbapal");
-
 const u32 gObjectEventPic_Izzy[] = INCBIN_U32("graphics/object_events/pics/people/izzy.4bpp");
 const u16 gObjectEventPal_Izzy[] = INCBIN_U16("graphics/object_events/palettes/izzy.gbapal");
 const u32 gObjectEventPic_Joe[] = INCBIN_U32("graphics/object_events/pics/people/joe.4bpp");

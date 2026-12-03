@@ -1361,59 +1361,6 @@ static const struct SpriteFrameImage sPicTable_ApricornTree[] = {
     overworld_frame(gObjectEventPic_ApricornTree, 2, 2, 0),
 };
 
-static const struct SpriteFrameImage sPicTable_ApricornTree[] = {
-    overworld_frame(gObjectEventPic_ApricornTree, 2, 2, 0),
-};
-
-static const struct SpriteFrameImage sPicTable_Izzy[] = {
-    overworld_ascending_frames(gObjectEventPic_Izzy, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Joe[] = {
-    overworld_ascending_frames(gObjectEventPic_Joe, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Matt[] = {
-    overworld_ascending_frames(gObjectEventPic_Matt, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Mimi[] = {
-    overworld_ascending_frames(gObjectEventPic_Mimi, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_TK[] = {
-    overworld_ascending_frames(gObjectEventPic_TK, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Portal[] = {
-    overworld_ascending_frames(gObjectEventPic_Portal, 8, 8),
-};
-
-static const struct SpriteFrameImage sPicTable_Koromon_OW[] = {
-    overworld_ascending_frames(gObjectEventPic_Koromon_OW, 2, 4), 
-};
-
-static const struct SpriteFrameImage sPicTable_Nyaromon_OW[] = {
-    overworld_ascending_frames(gObjectEventPic_Nyaromon_OW, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Tanemon_OW[] = {
-    overworld_ascending_frames(gObjectEventPic_Tanemon_OW, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Kuwagamon_Shadow[] = {
-    overworld_frame(gObjectEventPic_Kuwagamon_Shadow, 6, 6, 0),
-    overworld_frame(gObjectEventPic_Kuwagamon_Shadow, 6, 6, 1),
-};
-
-static const struct SpriteFrameImage sPicTable_Tokomon_OW[] = {
-    overworld_ascending_frames(gObjectEventPic_Tokomon_OW, 2, 4),
-};
-
-static const struct SpriteFrameImage sPicTable_Kuwagamon_OW[] = {
-    overworld_ascending_frames(gObjectEventPic_Kuwagamon_OW, 6, 6),
-};
-
 static const struct SpriteFrameImage sPicTable_Izzy[] = {
     overworld_ascending_frames(gObjectEventPic_Izzy, 2, 4),
 };
