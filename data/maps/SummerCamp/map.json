@@ -293,7 +293,7 @@
       "y": 12,
       "elevation": 0,
       "item": "ITEM_GREEN_MALACHITE",
-      "flag": "FLAG_SUMMER_CAMP_HIDDEN_01"
+      "flag": "FLAG_HIDDEN_ITEM_SUMMER_CAMP_GREEN_MALACHITE"
     },
     {
       "type": "hidden_item",
@@ -301,7 +301,7 @@
       "y": 23,
       "elevation": 0,
       "item": "ITEM_DELIVERY_LICENSE",
-      "flag": "FLAG_SUMMER_CAMP_HIDDEN_02"
+      "flag": "FLAG_HIDDEN_ITEM_SUMMER_CAMP_DELIVERY_LICENSE"
     }
   ]
 }

@@ -11,7 +11,6 @@ mapscripts SummerCamp_MapScripts {
 script SummerCamp_EventScript_Sign {
     lock
     msgbox(format("Remember to return to your cabin in an emergency if no adults are found!"))
-    setflag(FLAG_SYS_B_DASH)
     release
 }
 

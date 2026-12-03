@@ -364,7 +364,6 @@ static const struct Digivolution sChicchimonDigivolveTable[] = {
     {30, 11, 12, 13, 13, 13, SPECIES_PENGUINMON},
     {30, 11, 12, 13, 13, 13, SPECIES_MUCHOMON},
     {30, 11, 14, 12, 13, 13, SPECIES_FALCOMON_06},
-    {31, 12, 12, 12, 13, 13, SPECIES_DOTFALCOMON},
     DIGIVOLUTION_END,
 };
 
@@ -485,7 +484,6 @@ static const struct Digivolution sKoromonDigivolveTable[] = {
     {26, 14, 11, 13, 12, 10, SPECIES_SNOWAGUMON_06},
     {26, 12, 11, 12, 12, 12, SPECIES_BETAMON},
     {27, 14, 11, 13, 11, 10, SPECIES_BUSHIAGUMON},
-    {26, 12, 11, 12, 13, 10, SPECIES_DOTAGUMON},
     {26, 12, 11, 14, 12, 9, SPECIES_KUNEMON},
     {34, 17, 14, 15, 12, 11, SPECIES_LUCEMON},
     DIGIVOLUTION_END,
@@ -3939,7 +3937,7 @@ static const struct Digivolution sAngewomonDigivolveTable[] = {
 };
 
 static const struct Digivolution sScorpiomonDigivolveTable[] = {
-    // {178, 137, 113, 77, 101, 77, SPECIES_CTHYLLAMON},
+    {178, 137, 113, 77, 101, 77, SPECIES_CTHYLLAMON},
     {178, 137, 113, 77, 131, 77, SPECIES_PLESIOMON},
     // {178, 137, 113, 77, 101, 77, SPECIES_JUMBOGAMEMON},
     // {178, 137, 113, 77, 101, 77, SPECIES_GRANKUWAGAMON},
@@ -3960,7 +3958,7 @@ static const struct Digivolution sMegakabuterimon_blueDigivolveTable[] = {
 
 static const struct Digivolution sDragomonDigivolveTable[] = {
     // {202, 113, 77, 137, 113, 77, SPECIES_LEVIAMON},
-    // {202, 113, 77, 137, 113, 77, SPECIES_CTHYLLAMON},
+    {232, 113, 77, 137, 113, 77, SPECIES_CTHYLLAMON},
     // {202, 113, 77, 137, 113, 77, SPECIES_REGALECUSMON},
     // {202, 113, 77, 137, 113, 77, SPECIES_NEPTUNEMON},
     {202, 113, 77, 137, 143, 77, SPECIES_DEVITAMAMON},
@@ -4149,7 +4147,7 @@ static const struct Digivolution sArukenimonDigivolveTable[] = {
 };
 
 static const struct Digivolution sMarinedevimonDigivolveTable[] = {
-    // {148, 101, 107, 107, 143, 143, SPECIES_CTHYLLAMON},
+    {148, 101, 107, 107, 143, 143, SPECIES_CTHYLLAMON},
     // {148, 101, 107, 107, 143, 143, SPECIES_ANCIENTMERMAIMON},
     // {148, 101, 107, 107, 143, 143, SPECIES_BOLTBOUTAMON},
     // {148, 101, 107, 107, 143, 143, SPECIES_LEVIAMON},
@@ -4411,7 +4409,7 @@ static const struct Digivolution sKingsukamonDigivolveTable[] = {
 
 static const struct Digivolution sDivermonDigivolveTable[] = {
     // {154, 125, 77, 125, 77, 101, SPECIES_NEPTUNEMON},
-    // {154, 125, 77, 125, 77, 101, SPECIES_CTHYLLAMON},
+    {173, 125, 77, 125, 77, 125, SPECIES_CTHYLLAMON},
     {184, 125, 77, 125, 77, 101, SPECIES_MARINEANGEMON},
     // {154, 125, 77, 125, 77, 101, SPECIES_ANCIENTMERMAIMON},
     {154, 125, 107, 125, 77, 101, SPECIES_PUKUMON},
