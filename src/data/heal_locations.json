@@ -186,6 +186,24 @@
       "y": 52,
       "respawn_map": "MAP_BATTLE_FRONTIER_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_FRONTIER_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_PETALBURG_CITY_2",
+      "map": "MAP_PETALBURG_CITY",
+      "x": 15,
+      "y": 15
+    },
+    {
+      "id": "HEAL_LOCATION_ROUTE2",
+      "map": "MAP_ROUTE2",
+      "x": 16,
+      "y": 12
+    },
+    {
+      "id": "HEAL_LOCATION_ROUTE2_2",
+      "map": "MAP_ROUTE2",
+      "x": 67,
+      "y": 8
     }
   ]
 }

@@ -1,0 +1,202 @@
+{
+  "id": "MAP_SUMMER_CAMP_HOUSE",
+  "name": "SummerCamp_House",
+  "layout": "LAYOUT_SUMMER_CAMP_HOUSE",
+  "music": "MUS_DUMMY",
+  "region_map_section": "MAPSEC_ABANDONED_SHIP",
+  "requires_flash": false,
+  "weather": "WEATHER_NONE",
+  "map_type": "MAP_TYPE_NONE",
+  "allow_cycling": false,
+  "allow_escaping": false,
+  "allow_running": false,
+  "show_map_name": false,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": null,
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_IZZY",
+      "x": 10,
+      "y": 7,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_UP",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SummerCamp_House_EventScript_Izzy",
+      "flag": "0"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MIMI",
+      "x": 6,
+      "y": 6,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SummerCamp_House_EventScript_Mimi",
+      "flag": "FLAG_SUMMER_CAMP_HOUSE_HIDE_KIDS_IZZY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_MATT",
+      "x": 4,
+      "y": 4,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SummerCamp_House_EventScript_MattandTK",
+      "flag": "FLAG_SUMMER_CAMP_HOUSE_HIDE_KIDS_IZZY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_TK",
+      "x": 3,
+      "y": 5,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SummerCamp_House_EventScript_MattandTK",
+      "flag": "FLAG_SUMMER_CAMP_HOUSE_HIDE_KIDS_IZZY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_JOE",
+      "x": 12,
+      "y": 6,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SummerCamp_House_EventScript_Joe",
+      "flag": "FLAG_SUMMER_CAMP_HOUSE_HIDE_KIDS_IZZY"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_VAR_0",
+      "x": 7,
+      "y": 3,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_WANDER_LEFT_AND_RIGHT",
+      "movement_range_x": 0,
+      "movement_range_y": 1,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "SummerCamp_House_EventScript_OtherGender",
+      "flag": "FLAG_SUMMER_CAMP_HOUSE_HIDE_KIDS_IZZY"
+    }
+  ],
+  "warp_events": [
+    {
+      "x": 7,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_SUMMER_CAMP",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 8,
+      "y": 9,
+      "elevation": 0,
+      "dest_map": "MAP_SUMMER_CAMP",
+      "dest_warp_id": "0"
+    }
+  ],
+  "coord_events": [
+    {
+      "type": "trigger",
+      "x": 6,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_SUMMER_CAMP",
+      "var_value": "0",
+      "script": "SummerCamp_House_EventScript_EnteredShelter"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 8,
+      "elevation": 0,
+      "var": "VAR_SUMMER_CAMP",
+      "var_value": "0",
+      "script": "SummerCamp_House_EventScript_EnteredShelter"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 8,
+      "elevation": 0,
+      "var": "VAR_SUMMER_CAMP",
+      "var_value": "0",
+      "script": "SummerCamp_House_EventScript_EnteredShelter"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_SUMMER_CAMP",
+      "var_value": "0",
+      "script": "SummerCamp_House_EventScript_EnteredShelter"
+    },
+    {
+      "type": "trigger",
+      "x": 7,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_SUMMER_CAMP",
+      "var_value": "1",
+      "script": "SummerCamp_House_EventScript_LeaveShelter"
+    },
+    {
+      "type": "trigger",
+      "x": 8,
+      "y": 9,
+      "elevation": 0,
+      "var": "VAR_SUMMER_CAMP",
+      "var_value": "1",
+      "script": "SummerCamp_House_EventScript_LeaveShelter"
+    }
+  ],
+  "bg_events": [
+    {
+      "type": "sign",
+      "x": 9,
+      "y": 5,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SummerCamp_House_EventScript_FoodReservers"
+    },
+    {
+      "type": "sign",
+      "x": 15,
+      "y": 6,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SummerCamp_House_EventScript_FoodReservers"
+    },
+    {
+      "type": "sign",
+      "x": 0,
+      "y": 4,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SummerCamp_House_EventScript_FoodReservers"
+    },
+    {
+      "type": "sign",
+      "x": 0,
+      "y": 5,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "SummerCamp_House_EventScript_FoodReservers"
+    }
+  ]
+}

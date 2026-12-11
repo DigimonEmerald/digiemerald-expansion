@@ -43,12 +43,12 @@
 #define TEMP_FLAGS_END   FLAG_TEMP_1F
 #define NUM_TEMP_FLAGS   (TEMP_FLAGS_END - TEMP_FLAGS_START + 1)
 
-#define FLAG_UNUSED_0x020    0x20 // Unused Flag
-#define FLAG_UNUSED_0x021    0x21 // Unused Flag
-#define FLAG_UNUSED_0x022    0x22 // Unused Flag
-#define FLAG_UNUSED_0x023    0x23 // Unused Flag
-#define FLAG_UNUSED_0x024    0x24 // Unused Flag
-#define FLAG_UNUSED_0x025    0x25 // Unused Flag
+#define FLAG_SUMMER_CAMP_HIDDEN_01    0x20 // Summer Camp Green Malachite Hidden Item 
+#define FLAG_SUMMER_CAMP_HIDDEN_02    0x21 // Summer Camp Green Delivery License Hidden Item 
+#define FLAG_SUMMER_CAMP_HOUSE_HIDE_KIDS_IZZY    0x22 // Hides all kids in the summer camp house except Izzy
+#define FLAG_SUMMER_CAMP_ENABLE_KIDS    0x23 // Enables kids in OW for summer camp
+#define FLAG_SUMMER_CAMP_HIDE_IZZY    0x24 // Hides Izzy for Summer Camp
+#define FLAG_FORCE_LOAD_OFFSCREEN_OBJEV    0x25 // Force load offscreen objects
 #define FLAG_UNUSED_0x026    0x26 // Unused Flag
 #define FLAG_UNUSED_0x027    0x27 // Unused Flag
 #define FLAG_UNUSED_0x028    0x28 // Unused Flag
@@ -120,7 +120,7 @@
 #define FLAG_MOSSDEEP_GYM_SWITCH_3           0x66 //
 #define FLAG_MOSSDEEP_GYM_SWITCH_4           0x67 //
 
-#define FLAG_UNUSED_0x068                    0x68  // Unused Flag
+#define FLAG_NO_WHITEOUT                     0x68
 
 #define FLAG_OCEANIC_MUSEUM_MET_REPORTER     0x69
 #define FLAG_RECEIVED_HM_STRENGTH            0x6A
@@ -653,8 +653,8 @@
 #define FLAG_HIDDEN_ITEM_SAFARI_ZONE_NORTH_EAST_ZINC         (FLAG_HIDDEN_ITEMS_START + 0x6B)
 #define FLAG_HIDDEN_ITEM_SAFARI_ZONE_SOUTH_EAST_PP_UP        (FLAG_HIDDEN_ITEMS_START + 0x6C)
 #define FLAG_HIDDEN_ITEM_NAVEL_ROCK_TOP_SACRED_ASH           (FLAG_HIDDEN_ITEMS_START + 0x6D)
-#define FLAG_HIDDEN_ITEM_ROUTE_123_RARE_CANDY                (FLAG_HIDDEN_ITEMS_START + 0x6E)
-#define FLAG_HIDDEN_ITEM_ROUTE_105_BIG_PEARL                 (FLAG_HIDDEN_ITEMS_START + 0x6F)
+#define FLAG_HIDDEN_ITEM_SUMMER_CAMP_DELIVERY_LICENSE        (FLAG_HIDDEN_ITEMS_START + 0x6E)
+#define FLAG_HIDDEN_ITEM_SUMMER_CAMP_GREEN_MALACHITE         (FLAG_HIDDEN_ITEMS_START + 0x6F)
 
 #define FLAG_UNUSED_0x264  0x264 // Unused Flag
 #define FLAG_UNUSED_0x265  0x265 // Unused Flag
@@ -1222,23 +1222,23 @@
 #define FLAG_ITEM_SAFARI_ZONE_NORTH_EAST_NUGGET                     0x491
 #define FLAG_ITEM_SAFARI_ZONE_SOUTH_EAST_BIG_PEARL                  0x492
 
-#define FLAG_UNUSED_0x493                                           0x493 // Unused Flag
-#define FLAG_UNUSED_0x494                                           0x494 // Unused Flag
-#define FLAG_UNUSED_0x495                                           0x495 // Unused Flag
-#define FLAG_UNUSED_0x496                                           0x496 // Unused Flag
-#define FLAG_UNUSED_0x497                                           0x497 // Unused Flag
-#define FLAG_UNUSED_0x498                                           0x498 // Unused Flag
-#define FLAG_UNUSED_0x499                                           0x499 // Unused Flag
-#define FLAG_UNUSED_0x49A                                           0x49A // Unused Flag
-#define FLAG_UNUSED_0x49B                                           0x49B // Unused Flag
-#define FLAG_UNUSED_0x49C                                           0x49C // Unused Flag
-#define FLAG_UNUSED_0x49D                                           0x49D // Unused Flag
-#define FLAG_UNUSED_0x49E                                           0x49E // Unused Flag
-#define FLAG_UNUSED_0x49F                                           0x49F // Unused Flag
-#define FLAG_UNUSED_0x4A0                                           0x4A0 // Unused Flag
-#define FLAG_UNUSED_0x4A1                                           0x4A1 // Unused Flag
-#define FLAG_UNUSED_0x4A2                                           0x4A2 // Unused Flag
-#define FLAG_UNUSED_0x4A3                                           0x4A3 // Unused Flag
+#define FLAG_FILEISLAND_ENTRANCE_STARTER                            0x493
+#define FLAG_FILEISLAND_ENTRACE_IZZY                                0x494
+#define FLAG_FILEISLAND_ENTRACE_KUWAGAMON                           0x495
+#define FLAG_FILEISLAND_ENTRACE_IZZY_TREE                           0x496
+#define FLAG_ITEM_FILEISLAND_DARK_DIGITRON                          0x497
+#define FLAG_ITEM_FILEISLAND_POKEBALLS                              0x498
+#define FLAG_HIDE_IZZY_TREE                                         0x499
+#define FLAG_HIDE_RIVAL_TREE                                        0x49A
+#define FLAG_HIDE_TOKOMON                                           0x49B
+#define FLAG_ITEM_FILEISLAND_ENTRANCE_ORAN_BERRY                    0x49C
+#define FLAG_ITEM_FILEISLAND_ENTRANCE_POTION                        0x49D
+#define FLAG_ITEM_FILEISLAND_ENTRANCE_COURAGE                       0x49E
+#define FLAG_ITEM_FILEISLAND_ENTRANCE_NOSE_RING                     0x49F
+#define FLAG_ITEM_FILEISLAND_ENTRANCE_POWER_FRUIT                   0x4A0
+#define FLAG_ROUTE_1_MIMI_HIDE                                      0x4A1
+#define FLAG_ROUTE_1_HIDE_KUWAGAMON                                 0x4A2
+#define FLAG_CLIFF_EDGE_HIDE_KIDS                                   0x4A3
 #define FLAG_UNUSED_0x4A4                                           0x4A4 // Unused Flag
 #define FLAG_UNUSED_0x4A5                                           0x4A5 // Unused Flag
 #define FLAG_UNUSED_0x4A6                                           0x4A6 // Unused Flag

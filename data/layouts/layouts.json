@@ -4410,6 +4410,106 @@
       "secondary_tileset": "gTileset_MysteryEventsHouse",
       "border_filepath": "data/layouts/SootopolisCity_MysteryEventsHouse_1F_StairsUnblocked/border.bin",
       "blockdata_filepath": "data/layouts/SootopolisCity_MysteryEventsHouse_1F_StairsUnblocked/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUMMER_CAMP",
+      "name": "SummerCamp_Layout",
+      "width": 40,
+      "height": 30,
+      "primary_tileset": "gTileset_SnowMap",
+      "secondary_tileset": "gTileset_Mauville",
+      "border_filepath": "data/layouts/SummerCamp/border.bin",
+      "blockdata_filepath": "data/layouts/SummerCamp/map.bin"
+    },
+    {
+      "id": "LAYOUT_SUMMER_CAMP_HOUSE",
+      "name": "SummerCamp_House_Layout",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_GenericBuilding",
+      "border_filepath": "data/layouts/SummerCamp_House/border.bin",
+      "blockdata_filepath": "data/layouts/SummerCamp_House/map.bin"
+    },
+    {
+      "id": "LAYOUT_FILE_ISLAND_ENTRANCE",
+      "name": "FileIsland_Entrance_Layout",
+      "width": 45,
+      "height": 45,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/FileIsland_Entrance/border.bin",
+      "blockdata_filepath": "data/layouts/FileIsland_Entrance/map.bin"
+    },
+    {
+      "id": "LAYOUT_INSIDE_TREE",
+      "name": "InsideTree_Layout",
+      "width": 11,
+      "height": 10,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/InsideTree/border.bin",
+      "blockdata_filepath": "data/layouts/InsideTree/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE1",
+      "name": "Route1_Layout",
+      "width": 20,
+      "height": 62,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/Route1/border.bin",
+      "blockdata_filepath": "data/layouts/Route1/map.bin"
+    },
+    {
+      "id": "LAYOUT_FILE_ISLAND_CLIFF_EDGE",
+      "name": "FileIslandCliffEdge_Layout",
+      "width": 30,
+      "height": 33,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Mossdeep",
+      "border_filepath": "data/layouts/FileIslandCliffEdge/border.bin",
+      "blockdata_filepath": "data/layouts/FileIslandCliffEdge/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE2",
+      "name": "Route2_Layout",
+      "width": 81,
+      "height": 25,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/Route2/border.bin",
+      "blockdata_filepath": "data/layouts/Route2/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE3",
+      "name": "Route3_Layout",
+      "width": 40,
+      "height": 100,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/Route3/border.bin",
+      "blockdata_filepath": "data/layouts/Route3/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE4",
+      "name": "Route4_Layout",
+      "width": 80,
+      "height": 30,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Route4/border.bin",
+      "blockdata_filepath": "data/layouts/Route4/map.bin"
+    },
+    {
+      "id": "LAYOUT_SHELL_BAY",
+      "name": "ShellBay_Layout",
+      "width": 80,
+      "height": 70,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/ShellBay/border.bin",
+      "blockdata_filepath": "data/layouts/ShellBay/map.bin"
     }
   ]
 }

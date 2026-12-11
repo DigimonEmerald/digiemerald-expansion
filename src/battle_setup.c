@@ -507,6 +507,9 @@ void BattleSetup_StartLegendaryBattle(void)
     case SPECIES_FALCOMON:
         CreateBattleStartTask(B_TRANSITION_GRID_SQUARES, MUS_VS_MEW);
         break;
+    case SPECIES_KUWAGAMON:
+        CreateBattleStartTask(B_TRANSITION_BLUR, MUS_RG_VS_LEGEND);
+        break;
     }
 
     IncrementGameStat(GAME_STAT_TOTAL_BATTLES);
@@ -611,7 +614,7 @@ static void CB2_EndScriptedWildBattle(void)
 
     if (IsPlayerDefeated(gBattleOutcome) == TRUE)
     {
-        if (CurrentBattlePyramidLocation() != PYRAMID_LOCATION_NONE)
+        if (FlagGet(B_FLAG_NO_WHITEOUT) == 1)
             SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
         else
             SetMainCallback2(CB2_WhiteOut);
@@ -881,7 +884,7 @@ static void CB2_GiveStarter(void)
     ScriptGiveMon(starterMon, 5, ITEM_NONE);
     ResetTasks();
     PlayBattleBGM();
-    SetMainCallback2(CB2_StartFirstBattle);
+    SetMainCallback2(CB2_ReturnToFieldContinueScriptPlayMapMusic);
     BattleTransition_Start(B_TRANSITION_BLUR);
 }
 

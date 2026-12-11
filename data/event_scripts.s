@@ -1163,3 +1163,23 @@ EventScript_VsSeekerChargingDone::
 	.include "data/scripts/dexnav.inc"
 	.include "data/scripts/battle_frontier.inc"
 	.include "data/scripts/apricorn_tree.inc"
+
+	.include "data/maps/SummerCamp/scripts.inc"
+
+	.include "data/maps/SummerCamp_House/scripts.inc"
+
+	.include "data/maps/FileIsland_Entrance/scripts.inc"
+
+	.include "data/maps/InsideTree/scripts.inc"
+
+	.include "data/maps/Route1/scripts.inc"
+
+	.include "data/maps/FileIslandCliffEdge/scripts.inc"
+
+	.include "data/maps/Route2/scripts.inc"
+
+	.include "data/maps/Route3/scripts.inc"
+
+	.include "data/maps/Route4/scripts.inc"
+
+	.include "data/maps/ShellBay/scripts.inc"

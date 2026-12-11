@@ -556,6 +556,18 @@ static const struct SpritePalette sObjectEventSpritePalettes[] = {
     #ifdef ITEM_STRANGE_BALL
     {gObjectEventPal_StrangeBall,           OBJ_EVENT_PAL_TAG_BALL_STRANGE},
     #endif //ITEM_STRANGE_BALL
+    {gObjectEventPal_Izzy,                  OBJ_EVENT_PAL_TAG_IZZY},
+    {gObjectEventPal_Joe,                   OBJ_EVENT_PAL_TAG_JOE},
+    {gObjectEventPal_Matt,                  OBJ_EVENT_PAL_TAG_MATT},
+    {gObjectEventPal_Mimi,                  OBJ_EVENT_PAL_TAG_MIMI},
+    {gObjectEventPal_TK,                    OBJ_EVENT_PAL_TAG_TK},
+    {gObjectEventPal_Portal,                OBJ_EVENT_PAL_TAG_PORTAL},
+    {gObjectEventPal_Koromon_OW,            OBJ_EVENT_PAL_TAG_KOROMON},
+    {gObjectEventPal_Nyaromon_OW,           OBJ_EVENT_PAL_TAG_NYAROMON},
+    {gObjectEventPal_Tanemon_OW,            OBJ_EVENT_PAL_TAG_TANEMON},
+    {gObjectEventPal_Kuwagamon_Shadow,      OBJ_EVENT_PAL_TAG_KUWAGAMON_SHADOW},
+    {gObjectEventPal_Tokomon_OW,            OBJ_EVENT_PAL_TAG_TOKOMON},
+    {gObjectEventPal_Kuwagamon_OW,          OBJ_EVENT_PAL_TAG_KUWAGAMON},
 #endif //OW_FOLLOWERS_POKEBALLS
     {gObjectEventPal_Substitute,            OBJ_EVENT_PAL_TAG_SUBSTITUTE},
     {gObjectEventPaletteLight,              OBJ_EVENT_PAL_TAG_LIGHT},
@@ -9474,6 +9486,9 @@ static void UpdateObjectEventOffscreen(struct ObjectEvent *objectEvent, struct S
 
     if ((s16)y >= DISPLAY_HEIGHT + 16 || (s16)y2 < -16)
         objectEvent->offScreen = TRUE;
+
+    if (FlagGet(FLAG_FORCE_LOAD_OFFSCREEN_OBJEV))
+        objectEvent->offScreen = FALSE;
 }
 
 static void UpdateObjectEventSpriteVisibility(struct ObjectEvent *objectEvent, struct Sprite *sprite)
