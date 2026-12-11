@@ -9272,7 +9272,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .palette = gMonPalette_Ignitemon,
         .shinyPalette = gMonShinyPalette_Ignitemon,
         .iconSprite = gMonIcon_Ignitemon,
-        .iconPalIndex = 0,
+        .iconPalIndex = 2,
         .pokemonJumpType = PKMN_JUMP_TYPE_NONE,
         SHADOW(0, 4, SHADOW_SIZE_S)
         FOOTPRINT(Ignitemon)
