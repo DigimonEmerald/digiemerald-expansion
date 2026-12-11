@@ -14,13 +14,13 @@
   "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
   "connections": [
     {
-      "map": "MAP_ROUTE1",
+      "map": "MAP_RECORD_CORNER",
       "offset": 0,
       "direction": "up"
     },
     {
       "map": "MAP_ROUTE3",
-      "offset": 0,
+      "offset": -60,
       "direction": "left"
     },
     {

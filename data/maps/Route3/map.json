@@ -15,8 +15,18 @@
   "connections": [
     {
       "map": "MAP_ROUTE2",
-      "offset": 0,
+      "offset": 60,
       "direction": "right"
+    },
+    {
+      "map": "MAP_ROUTE4",
+      "offset": 0,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_SHELL_BAY",
+      "offset": 30,
+      "direction": "left"
     }
   ],
   "object_events": [],
